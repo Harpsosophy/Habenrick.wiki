@@ -1,0 +1,3 @@
+- New logo
+- Dropdown menus
+- Possible subdomain
